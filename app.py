@@ -1,6 +1,6 @@
 """
 Streamlit deployment for the Mobile Price Prediction model.
-Loads the artifact persisted in Section 7 of 16.ipynb (model + scaler + feature order)
+Loads the artifact persisted in Section 7 of Group_16.ipynb (model + scaler + feature order)
 and serves a form that accepts raw, human-readable feature values, applies the same
 encoding used at training time, and returns the predicted price_range.
 
